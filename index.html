@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Study Planner</h1>
+        <p>Organize your studies. Achieve your goals.</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h2>My Dashboard</h2>
+            <p>Welcome! Ready to study today?</p>
+
+            <div class="stats">
+                <div class="card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Completed</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>My Study Tasks</h2>
+
+            <input type="text" id="taskInput"
+                placeholder="Enter your study task">
+
+            <input type="text" id="subjectInput"
+                placeholder="Enter subject">
+
+            <input type="date" id="dateInput">
+
+            <button id="addTask">Add Task</button>
+
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
